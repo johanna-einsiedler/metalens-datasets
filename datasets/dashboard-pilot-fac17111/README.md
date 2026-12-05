@@ -1,6 +1,6 @@
 # GenAI at work — Experiments
 
-Work experiments on generative AI: tasks, arms, outcomes and every reported estimate of the included papers, extracted in four passes and checked against the PDF; verification by the coders in progress.
+Work experiments on generative AI: tasks, arms, outcomes and every reported estimate of the included papers, extracted in four passes and checked against the PDF. Verification in progress: 36 of 100 papers checked by two coders as of 5 Dec 2026.
 
 **AI-only** · 168 papers · 395 records · by Johanna Einsiedler, Maria del Rio Chanona and Ole Teutloff
 
@@ -12,7 +12,7 @@ Keywords: generative AI, work, productivity, experiments, systematic review, liv
 
 ## About this dataset
 
-Release 8 (2026-12-04) of the dataset behind the living review *Generative AI at Work*: the tasks, arms, outcomes and reported estimates of the 168 included papers. The records are the model's: no record has been checked by a person yet, and the coders' verification is in progress.
+Release 8 (2026-12-04) of the dataset behind the living review *Generative AI at Work*: the tasks, arms, outcomes and reported estimates of the 168 included papers. The records are the model's. Verification in progress: 36 of 100 papers checked by two coders as of 5 Dec 2026. The coders check the extraction in the review's project on Metalens; their corrections are not yet part of this release.
 
 - The review's site, with the evidence dashboard: [johanna-einsiedler.github.io/genai-at-work](https://johanna-einsiedler.github.io/genai-at-work/)
 - The review's code and data on GitHub: [github.com/johanna-einsiedler/genai-at-work](https://github.com/johanna-einsiedler/genai-at-work); this release is in [dashboard/data/dashboard-pilot-fac17111-v8](https://github.com/johanna-einsiedler/genai-at-work/tree/main/dashboard/data/dashboard-pilot-fac17111-v8)
