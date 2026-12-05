@@ -1,0 +1,25 @@
+{
+  "number": 8,
+  "path": "releases/v8",
+  "created_at": "2026-12-04T05:59:55+01:00",
+  "content_sha": "ad7eb7436fff1f90fbed966854fd001c3c94b178e5e4b36f1819fdb62d88f737",
+  "credibility": {
+    "tier": "ai_only",
+    "label": "AI-only",
+    "agreed": 0,
+    "audited": 0,
+    "n_records": 395,
+    "label_long": "No record was reviewed by a person."
+  },
+  "doi": null,
+  "files": [
+    "README.md",
+    "evidence.json",
+    "release.json",
+    "tables/arms.json",
+    "tables/entries.json",
+    "tables/outcomes.json",
+    "tables/results.json",
+    "tile-prompt.md"
+  ]
+}
